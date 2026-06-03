@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>차지훈 | 자기소개</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f3ef;
+      font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 60px 56px;
+      max-width: 560px;
+      width: 100%;
+      box-shadow: 0 4px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 32px;
+    }
+
+    .name {
+      font-size: 42px;
+      font-weight: 800;
+      color: #1a1a1a;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .intro {
+      font-size: 20px;
+      color: #666;
+      font-weight: 400;
+      margin-bottom: 48px;
+      line-height: 1.5;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #aaa;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .likes {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+
+    .like-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .like-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #f5f3ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .like-text {
+      font-size: 22px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .divider {
+      height: 1px;
+      background: #f0eeea;
+      margin-bottom: 36px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: #1a1a1a;
+      transition: opacity 0.2s;
+    }
+
+    .contact-link:hover {
+      opacity: 0.6;
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-platform {
+      font-size: 13px;
+      color: #aaa;
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+
+    .contact-handle {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">👋</div>
+
+    <div class="name">차지훈</div>
+    <div class="intro">안녕하세요</div>
+
+    <div class="section-label">좋아하는 것</div>
+    <div class="likes">
+      <div class="like-item">
+        <div class="like-icon">✈️</div>
+        <div class="like-text">여행</div>
+      </div>
+      <div class="like-item">
+        <div class="like-icon">📚</div>
+        <div class="like-text">독서</div>
+      </div>
+      <div class="like-item">
+        <div class="like-icon">✏️</div>
+        <div class="like-text">공부</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section-label">연락처</div>
+    <a class="contact-link" href="https://www.instagram.com/showdown2000" target="_blank">
+      <div class="contact-icon">📷</div>
+      <div class="contact-info">
+        <span class="contact-platform">Instagram</span>
+        <span class="contact-handle">@showdown2000</span>
+      </div>
+    </a>
+  </div>
+</body>
+</html>
